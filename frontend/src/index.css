@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body { @apply bg-ink-50 text-ink-900 font-sans antialiased; }
+  .dark body { @apply bg-ink-950 text-ink-100; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-leaf-500; }
+}
+@layer components {
+  .card { @apply rounded-xl border border-ink-200 bg-white dark:border-ink-800 dark:bg-ink-900; }
+  .input { @apply w-full rounded-lg border border-ink-300 bg-white px-3 py-2 text-sm placeholder:text-ink-400 focus:border-leaf-500 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-100; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-leaf-600 text-white hover:bg-leaf-700; }
+  .btn-ghost { @apply btn border border-ink-300 bg-transparent text-ink-800 hover:bg-ink-100 dark:border-ink-700 dark:text-ink-100 dark:hover:bg-ink-800; }
+  .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-700; }
+  .th { @apply px-3 py-2 text-left text-xs font-semibold text-ink-500 dark:text-ink-400; }
+  .td { @apply px-3 py-2.5 text-sm; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
